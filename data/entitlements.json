@@ -1,0 +1,6 @@
+[
+    { "name": "ROLE_USER",   "displayName": "Standard user" },
+    { "name": "CAP_PAYROLL", "displayName": "Payroll app"  },
+    { "name": "CAP_HR",      "displayName": "HR app"       },
+    { "name": "CAP_FINANCE", "displayName": "Finance app"  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "username": "Barbara.Wilson",
+    "firstname": "Barbara",
+    "lastname": "Wilson",
+    "email": "Barbara.Wilson@demoexample.com",
+    "": [
+      "ROLE_entitlementsUSER",
+      "CAP_PAYROLL"
+    ]
+  },
+  {
+    "username": "Betty.Young",
+    "firstname": "Betty",
+    "lastname": "Young",
+    "email": "Betty.Young@demoexample.com",
+    "entitlements": [
+      "ROLE_USER",
+      "CAP_PAYROLL"
+    ]
+  },
+  {
+    "username": "Christopher.Clark",
+    "firstname": "Christopher",
+    "lastname": "Clark",
+    "email": "Christopher.Clark@demoexample.com",
+    "entitlements": [
+      "ROLE_USER",
+      "CAP_FINANCE"
+    ]
+  },
+  {
+    "username": "Daniel.Lewis",
+    "firstname": "Daniel",
+    "lastname": "Lewis",
+    "email": "Daniel.Lewis@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "George.Wright",
+    "firstname": "George",
+    "lastname": "Wright",
+    "email": "George.Wright@demoexample.com",
+    "entitlements": [
+      "ROLE_USER",
+      "CAP_FINANCE"
+    ]
+  },
+  {
+    "username": "James.Smith",
+    "firstname": "James",
+    "lastname": "Smith",
+    "email": "James.Smith@demoexample.com",
+    "entitlements": [
+      "ROLE_USER",
+      "CAP_PAYROLL"
+    ]
+  },
+  {
+    "username": "Joseph.Thompson",
+    "firstname": "Joseph",
+    "lastname": "Thompson",
+    "email": "Joseph.Thompson@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Karen.Hall",
+    "firstname": "Karen",
+    "lastname": "Hall",
+    "email": "singleAccountAgg@email.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Kenneth.Hill",
+    "firstname": "Kenneth",
+    "lastname": "Hill",
+    "email": "Kenneth.Hill@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Linda.Davis",
+    "firstname": "Linda",
+    "lastname": "Davis",
+    "email": "Linda.Davis@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Lisa.Rodriguez",
+    "firstname": "Lisa",
+    "lastname": "Rodriguez",
+    "email": "Lisa.Rodriguez@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Margaret.Garcia",
+    "firstname": "Margaret",
+    "lastname": "Garcia",
+    "email": "Margaret.Garcia@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Mark.Allen",
+    "firstname": "Mark",
+    "lastname": "Allen",
+    "email": "Mark.Allen@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Mary.Johnson",
+    "firstname": "Mary",
+    "lastname": "Johnson",
+    "email": "Mary.Johnson@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Michael.Miller",
+    "firstname": "Michael",
+    "lastname": "Miller",
+    "email": "Michael.Miller@demoexample.com",
+    "entitlements": [
+      "ROLE_USER",
+      "CAP_FINANCE"
+    ]
+  },
+  {
+    "username": "Robert.Brown",
+    "firstname": "Robert",
+    "lastname": "Brown",
+    "email": "Robert.Brown@demoexample.com",
+    "entitlements": [
+      "CAP_HR"
+    ]
+  },
+  {
+    "username": "Sandra.Lopez",
+    "firstname": "Sandra",
+    "lastname": "Lopez",
+    "email": "Sandra.Lopez@demoexample.com",
+    "entitlements": [
+      "ROLE_USER"
+    ]
+  },
+  {
+    "username": "Imran.Javaid",
+    "firstname": "Imran",
+    "lastname": "Javaid",
+    "email": "Imran.Javaid@demoexample.com",
+    "entitlements": [
+      "CAP_PAYROLL"
+    ]
+  },
+  {
+    "username": "Emaily.clark",
+    "firstname": "Emaily",
+    "lastname": "clark",
+    "email": "Emaily.clark@emailcom",
+    "entitlements": []
+  },
+  {
+    "username": "Emily.Clark",
+    "firstname": "Emily",
+    "lastname": "Clark",
+    "email": "Emily.Clark@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "Amanda.Jackson",
+    "firstname": "Amanda",
+    "lastname": "Jackson",
+    "email": "Amanda.Jackson@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "Sarah.Johnson",
+    "firstname": "Sarah",
+    "lastname": "Johnson",
+    "email": "Sarah.Johnson@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "Jennifer.Anderson",
+    "firstname": "Jennifer",
+    "lastname": "Anderson",
+    "email": "Jennifer.Anderson@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "Robert.Taylor",
+    "firstname": "Robert",
+    "lastname": "Taylor",
+    "email": "Robert.Taylor@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "Emily.Davis",
+    "firstname": "Emily",
+    "lastname": "Davis",
+    "email": "Emily.Davis@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "William.Thomas",
+    "firstname": "William",
+    "lastname": "Thomas",
+    "email": "William.Thomas@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "Aarav.Sharma",
+    "firstname": "Aarav",
+    "lastname": "Sharma",
+    "email": "Aarav.Sharma@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "Arjun.Singh",
+    "firstname": "Arjun",
+    "lastname": "Singh",
+    "email": "Arjun.Singh@demoexample.com",
+    "entitlements": []
+  },
+  {
+    "username": "Aadhya.Rao",
+    "firstname": "Aadhya",
+    "lastname": "Rao",
+    "email": "Aadhya.Rao@demoexample.com",
+    "entitlements": []
+  }
+]
